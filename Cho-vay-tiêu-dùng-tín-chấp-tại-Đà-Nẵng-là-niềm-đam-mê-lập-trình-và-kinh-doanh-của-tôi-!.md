@@ -1,0 +1,10 @@
+Xin chào !
+Tôi tên là Hiếu, tôi là một lập trình viên website thương mại điện tử. Tôi thích lập trình và thực hiện bảo mật các website về tài chính - ngân hàng. Tôi hiện tại đang làm việc bộ phận IT tại Công ty tài chính Prudential Finance Việt Nam.
+Công ty tôi hoạt động trong lĩnh vực cho vay tiêu dùng, vay tiền tín chấp cá nhân. Hiện tại tôi đang quản trị website tài chính [cho vay tin chap da nang](https://vaytinchapdanang.vn). Với hệ thống các website tài chính của tôi cung cấp thông tin cho các khách hàng với sự chi tiết của khoản vay giúp khách hàng nắm bắt được thông tin nhanh chóng.
+## Prudential là công ty hàng đầu cho vay tín chấp tại Đà Nẵng.
+[Vay tin chap prudential da nang](https://vaytinchapdanang.vn/tin-tuc/vay-tin-chap/vay-tin-chap-prudential-da-nang-21.html) là chương trình cho vay tiền tiêu dùng trả góp tín chấp không cần thế chấp tài sản tại Đà Nẵng. Khoản vay nhanh lên đến 100tr với thời gian vay đến 4 năm.Hiện tại công ty tôi đang cung câp 4 sản phẩm vay tín chấp là vay tín  chấp tiêu dùng theo lương, vay theo bảo hiểm nhân thọ, vay theo thẻ tín dụng, vay theo hóa đơn điện. Chỉ cần hồ sơ đơn giản là các bạn có thể dễ dàng thực hiện khoản vay tín chấp của mình.
+## Vay tiêu dùng tại Đà Nẵng Prudential nhanh chóng 
+Mọi khoản [vay tiêu dùng trả góp tại đà nẵng](https://vaytinchapdanang.vn/tin-tuc/vay-tin-chap/vay-tieu-dung-da-nang-prudential-23.html) đều có thể được duyệt trong 24h với sự đa dạng trong các khoản vay tín chấp. Vay tiêu dùng đã trở nên phổ biến trong đời sống hàng ngày giúp mọi người dễ dàng có được khoản vay để thực hiện được kế hoạch tài chính của mình. Vay tiền tiêu dùng trả góp lãi suất thấp Prudential là chương trình dành cho tất cả khách hàng dang sinh sống và làm việc tại đà nẵng quảng nam. Với phương châm hoạt động của chúng tôi là sự lắng nghe và thấu hiểu khách hàng, chúng tôi luôn quan tâm khách hàng đang cần gì để phục vụ tốt nhất cho khách hàng với các khoản vay ưu đãi nhất.
+
+**Bạn đam mê về tài chính ngân hàng, hãy kết nối với tôi [Fanpage Vay tin chap](https://www.facebook.com/vaytinchaptaidanang24h/).**
+
